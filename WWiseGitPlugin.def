@@ -1,0 +1,9 @@
+; WWiseGitPlugin.def : Declares the module parameters for the DLL.
+
+LIBRARY  "WWiseGITPlugin"
+
+EXPORTS
+    ; Explicit exports can go here
+    AkSourceControlGetPluginIDList
+    AkSourceControlGetPluginInfo
+    AkSourceControlCreatePlugin
